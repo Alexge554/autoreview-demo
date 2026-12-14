@@ -1,0 +1,26 @@
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.util.Optional;
+
+class OrderPreview {
+    boolean paid(String status) {
+        return status == "PAID";
+    }
+
+    int firstByte(String path) throws IOException {
+        InputStream input = new FileInputStream(path);
+        return input.read();
+    }
+
+    String caption(Optional<String> label) {
+        return label.get();
+    }
+
+    int optionalLimit(String text) {
+        try {
+            return Integer.parseInt(text);
+        } catch (NumberFormatException ignored) {}
+        return 10;
+    }
+}
