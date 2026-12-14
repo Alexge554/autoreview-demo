@@ -11,7 +11,8 @@ class OrderPreview {
 
     int firstByte(String path) throws IOException {
         InputStream input = new FileInputStream(path);
-        return input.read();
+        int value = input.read();
+        return value;
     }
 
     String caption(Optional<String> label) {
