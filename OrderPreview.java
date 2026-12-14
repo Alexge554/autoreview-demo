@@ -4,6 +4,7 @@ import java.io.InputStream;
 import java.util.Optional;
 
 class OrderPreview {
+    // Preview of a sample order.
     boolean paid(String status) {
         return status == "PAID";
     }
