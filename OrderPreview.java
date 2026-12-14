@@ -6,7 +6,7 @@ import java.util.Optional;
 class OrderPreview {
     // Preview of a sample order.
     boolean paid(String status) {
-        return status == "PAID";
+        return "PAID".equals(status);
     }
 
     int firstByte(String path) throws IOException {
